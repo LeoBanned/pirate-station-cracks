@@ -6,6 +6,9 @@ on:
     tags:
       - "void-checker-v*"
 
+permissions:
+  contents: write
+
 jobs:
   windows-build:
     name: Build Windows .exe + .msi
